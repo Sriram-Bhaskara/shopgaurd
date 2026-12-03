@@ -71,17 +71,16 @@ Backend runs on `localhost:4000`, admin dashboard on `localhost:3000`.
 
 ## ₹1 lakh prototype budget
 
-| Item | ₹ |
-|---|---|
-| WhatsApp Business API + messaging | 12,000 |
-| Cloud + threat-feed APIs, 6 months | 15,000 |
-| Insurance partner setup + first premiums | 25,000 |
-| Pilot onboarding: 35 shops + 15 clinics | 20,000 |
-| Window stickers + QR trust badges | 8,000 |
-| Regional voice recordings | 8,000 |
-| DPDP legal review | 7,000 |
-| Contingency | 5,000 |
-| **Total** | **1,00,000** |
+| Category | ₹ | What it covers |
+|---|---:|---|
+| Software development | 25,000 | WhatsApp Business API setup, backend development, OCR integration, admin dashboard, Razorpay billing |
+| Cloud and hosting | 12,000 | 6 months of cloud compute, PostgreSQL, file storage, backups |
+| Security tools and testing | 15,000 | Google Safe Browsing API, PhishTank feed, URL reputation data, pentest, monitoring tools |
+| Legal and compliance | 10,000 | DPDP Act review, insurance partner paperwork, terms of service, shop subscription agreement |
+| Marketing | 15,000 | QR trust stickers, posters for shop doors, regional-language voice recordings, onboarding leaflets |
+| Customer support | 13,000 | 3 months of a part-time field support rep, WhatsApp support in Hindi/Telugu, 1930 escalation helpdesk |
+| Devices for pilot shops (optional) | 10,000 | Low-cost IoT counter buzzer for town-wide alerts, backup basic phones for testing |
+| **Total** | **1,00,000** | |
 
 ## Team
 

@@ -22,6 +22,19 @@ WhatsApp-native fraud shield for small shops and clinics in tier-2 India. Rule-b
 - Q3: launch clinic DPDP module, 5,000 users.
 - Q4: 10,000 paying users, bank API partnership.
 
+## ₹1 lakh budget split
+
+| Category | ₹ |
+|---|---:|
+| Software development | 25,000 |
+| Cloud and hosting | 12,000 |
+| Security tools and testing | 15,000 |
+| Legal and compliance | 10,000 |
+| Marketing | 15,000 |
+| Customer support | 13,000 |
+| Devices for pilot shops (optional) | 10,000 |
+| **Total** | **1,00,000** |
+
 ## Team roles
 - 1 backend engineer (detection + WhatsApp)
 - 1 ops lead (shop onboarding + insurance partner)
