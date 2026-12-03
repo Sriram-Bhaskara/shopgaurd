@@ -83,8 +83,7 @@ Backend runs on `localhost:4000`, admin dashboard on `localhost:3000`.
 | **Total** | **1,00,000** | |
 
 ## Team
-
-_Add your team names here._
+ToaterMotor inc.
 
 ## License
 
