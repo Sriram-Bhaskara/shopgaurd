@@ -88,4 +88,4 @@ _Add your team names here._
 
 ## License
 
-MIT
+MIT-
