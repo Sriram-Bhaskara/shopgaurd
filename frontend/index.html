@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopGuard Admin</title>
+<style>
+  :root { --bg:#0b1020; --card:#151b35; --text:#eef1ff; --muted:#8a92b2; --green:#2ecc71; --yellow:#f1c40f; --red:#e74c3c; --accent:#6c7cff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Segoe UI',sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:20px 32px; background:linear-gradient(90deg,#1a2050,#2a1a5a); display:flex; justify-content:space-between; align-items:center; }
+  h1 { margin:0; font-size:24px; }
+  .tag { background:var(--accent); padding:4px 10px; border-radius:12px; font-size:12px; }
+  main { padding:32px; max-width:1200px; margin:auto; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:32px; }
+  .card { background:var(--card); padding:20px; border-radius:12px; border:1px solid #232a52; }
+  .metric { font-size:32px; font-weight:bold; margin:8px 0; }
+  .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:1px; }
+  .section-title { font-size:18px; margin:24px 0 12px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border-radius:12px; overflow:hidden; }
+  th, td { padding:12px 16px; text-align:left; border-bottom:1px solid #232a52; }
+  th { background:#1b2345; color:var(--muted); font-size:12px; text-transform:uppercase; }
+  .pill { padding:3px 10px; border-radius:10px; font-size:12px; }
+  .pill.high { background:rgba(231,76,60,0.2); color:var(--red); }
+  .pill.medium { background:rgba(241,196,15,0.2); color:var(--yellow); }
+  .demo-chat { background:#0f1428; padding:20px; border-radius:12px; max-width:420px; margin:0 auto; }
+  .msg { padding:10px 14px; border-radius:12px; margin:8px 0; max-width:85%; }
+  .msg.in { background:#242b55; align-self:flex-start; }
+  .msg.out { background:#1f4d33; margin-left:auto; }
+  .chat-wrap { display:flex; flex-direction:column; }
+  .footer { text-align:center; color:var(--muted); padding:20px; font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🛡️ ShopGuard <span class="tag">Admin Dashboard</span></h1>
+  <div>Pilot: Warangal · Day 42 of 90</div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><div class="label">Shops Protected</div><div class="metric">52</div><div style="color:var(--green)">+8 this week</div></div>
+    <div class="card"><div class="label">Clinics Protected</div><div class="metric">18</div><div style="color:var(--green)">+3 this week</div></div>
+    <div class="card"><div class="label">Scams Blocked</div><div class="metric">143</div><div style="color:var(--green)">+21 today</div></div>
+    <div class="card"><div class="label">Rupees Saved</div><div class="metric">₹6.87L</div><div style="color:var(--muted)">self-reported</div></div>
+    <div class="card"><div class="label">Guarantee Claims</div><div class="metric">2</div><div style="color:var(--muted)">₹8,000 paid</div></div>
+    <div class="card"><div class="label">Active Towns</div><div class="metric">4</div><div style="color:var(--muted)">Warangal, Hanamkonda, Kazipet, Mahbubabad</div></div>
+  </div>
+
+  <div class="section-title">Trending scams in your area (last 7 days)</div>
+  <table>
+    <thead><tr><th>Pattern</th><th>Reports</th><th>Severity</th></tr></thead>
+    <tbody>
+      <tr><td>Fake KYC-update SMS</td><td>34</td><td><span class="pill high">HIGH</span></td></tr>
+      <tr><td>UPI collect-request scam</td><td>28</td><td><span class="pill high">HIGH</span></td></tr>
+      <tr><td>Fake payment screenshot</td><td>21</td><td><span class="pill medium">MED</span></td></tr>
+      <tr><td>Electricity bill overdue</td><td>15</td><td><span class="pill medium">MED</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-title">How a shopkeeper uses ShopGuard</div>
+  <div class="demo-chat">
+    <div class="chat-wrap">
+      <div class="msg in">Dear customer, your UPI KYC expires today. Update at bit.ly/upi-kyc-fix</div>
+      <div class="msg out">Forwarded to ShopGuard 🛡️</div>
+      <div class="msg in"><b>🔴 SCAM</b><br>Known phishing link. 47 shops in your area reported this today. Do not click. Delete.</div>
+      <div class="msg in">🔊 Voice note in Telugu attached</div>
+    </div>
+  </div>
+
+  <div class="section-title">Verifying a payment at the counter</div>
+  <div class="demo-chat">
+    <div class="chat-wrap">
+      <div class="msg out">📷 Photo of customer's payment screen sent to ShopGuard 🛡️</div>
+      <div class="msg in"><b>🟡 WAIT</b><br>UTR number missing from this payment screen. This may be fake.<br>Do NOT hand over goods until your bank SMS confirms ₹2,400. Wait 2 minutes.</div>
+      <div class="msg out">📷 Second photo — bank SMS received</div>
+      <div class="msg in"><b>🟢 CONFIRMED</b><br>Bank SMS matches. ₹2,400 credited. Safe to complete the sale.</div>
+    </div>
+  </div>
+</main>
+<div class="footer">ShopGuard · fraud shield for small shops and clinics · money-back promise on every safe verdict</div>
+</body>
+</html>
